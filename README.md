@@ -1,3 +1,14 @@
+Hospital Emergency Room Dashboard | Power BI, SQL
+
+Problem Statement:
+Built a data-driven solution to analyze ER patient flow, long wait times, and operational inefficiencies to improve hospital decision-making, reduce delays, and enhance patient satisfaction.
+
+- Developed an interactive Power BI dashboard analyzing 9,000+ ER patient records, tracking KPIs like wait time (35.3 mins), satisfaction score (4.99/5), and referral patterns, enabling real-time performance monitoring
+- Identified critical insights such as 59% patients missing wait-time targets, peak footfall on Saturdays, and highest demand in the 30–39 age group, helping optimize staffing and resource allocation
+- Designed dynamic dashboards with DAX measures, slicers, and trend analysis, improving visibility into daily/hourly patient flow and operational bottlenecks, leading to better efficiency and decision-making
+
+
+
 # Hospital Emergency Room Dashboard | Power BI, SQL
 
 ## Project Overview
